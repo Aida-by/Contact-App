@@ -1,0 +1,24 @@
+.deleteAll,
+.bulkDeletebtn {
+  color: rgb(182, 30, 30);
+  background-color: rgba(240, 218, 218, 0.784);
+  border: 1px solid rgb(182, 30, 30);
+  width: 30%;
+  height: 30px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.4s all ease-in-out;
+  font-size: 1rem;
+}
+.deleteAll:hover,
+.bulkDeletebtn:hover {
+  background-color: rgb(182, 30, 30);
+  color: rgba(240, 218, 218, 0.784);
+}
+.action {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}

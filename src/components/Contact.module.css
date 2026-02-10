@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+input{
+ border: 2px solid #1b5c0092;
+  outline: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: #3bb10992;
+  font-size: 1rem;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 30px 60px -12px,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+  width: 34%;
+  height: 475px;
+  border-radius: 8px;
+}
+.formSection,
+.listContacts {
+  background-color: #fff;
+}
+
+.formSection button {
+  width: calc(90% + 20px);
+  background-color: #f1f8ee;
+  color: #1b5c0092;
+  border: 1px solid #1b5c0092;
+  font-size: 1rem;
+  margin: 40px 0;
+}
+.formSection button:hover {
+  background-color: #1b5c0092;
+  color: #f1f8ee;
+}
+.formSection button {
+  height: 30px;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.4s all ease-in-out;
+  font-size: 1rem;
+}
+
+
+.listContacts {
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 30px 60px -12px,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+
+  width: 64%;
+  height: 475px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  .formSection,
+  .listContacts {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .formSection button {
+    width: 90%;
+  }
+}

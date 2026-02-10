@@ -1,0 +1,26 @@
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  margin: 10px;
+}
+.inputWrapper input {
+  width: 100%;
+  height: 40px;
+}
+.errorDiv{
+  min-height:20px;
+}
+
+.error {
+  color: red;
+  font-size: 0.7rem;
+  margin-top:2px;
+  text-align: center;
+}

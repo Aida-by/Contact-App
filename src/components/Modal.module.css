@@ -1,0 +1,34 @@
+.modal{
+  background-color: rgba(128,128,128,0.7);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.modal > div{
+  background-color: #fff;
+  width: 500px;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.modal p{
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.modal button{
+  padding:7px 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+.modal button:hover{
+  transform: scale(1.1);
+}
